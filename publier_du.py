@@ -48,6 +48,7 @@ def main():
                 sh("gh", "release", "download", it["tag"], "-D", d)
                 video = os.path.join(d, it.get("video", "reel.mp4"))
                 cover = os.path.join(d, it["couverture"]) if it.get("couverture") else None
+                print("fichiers :", {f: os.path.getsize(os.path.join(d, f)) for f in os.listdir(d)}, flush=True)
                 if it.get("test"):
                     res = meta_api.test(video, cover)
                     ok = True

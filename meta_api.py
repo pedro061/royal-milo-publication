@@ -115,8 +115,16 @@ def page_token():
 def rupload(url, path, token):
     raw = open(path, "rb").read()
     req = urllib.request.Request(url, data=raw, method="POST", headers={
-        "Authorization": "OAuth " + token, "offset": "0", "file_size": str(len(raw))})
-    return _open(req, timeout=900)
+        "Authorization": "OAuth " + token, "offset": "0", "file_size": str(len(raw)),
+        "Content-Type": "application/octet-stream"})
+    etape = url.split("rupload.facebook.com/")[-1].split("/")[0]
+    for essai in range(3):
+        try:
+            return _open(req, timeout=900)
+        except SystemExit as e:
+            if essai == 2:
+                raise SystemExit(f"[{etape}, {len(raw)} octets] {e}")
+            time.sleep(10)
 
 
 # ---------- lecture / commentaires ----------
@@ -270,7 +278,7 @@ def programmer(quand, path, legende_file, cover=None):
 
 def test(path, cover=None):
     """Vérifie les 4 chaînes sans rien rendre public."""
-    out = {}
+    out = {"fichier": f"{os.path.basename(path)} {os.path.getsize(path)} octets"}
     out["instagram"] = call("GET", f"{BASE}/{IG}", {"fields": "username,followers_count"})
     out["page"] = call("GET", f"{BASE}/{PAGE}", {"fields": "name,instagram_business_account{username}"},
                        page_token())
