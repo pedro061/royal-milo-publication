@@ -1,0 +1,6 @@
+meta-api.log
+meta-api.txt
+__pycache__/
+*.mp4
+*.jpg
+*.png

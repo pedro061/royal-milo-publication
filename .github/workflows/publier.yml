@@ -1,0 +1,38 @@
+name: Publier les reels Royal Milo
+
+# Créneaux (heure de Paris) : 07:30 09:00 11:00 12:00 13:30 16:00 17:30 18:30 19:30 21:00.
+# GitHub compte en UTC : on couvre l'heure d'hiver (UTC+1) et l'heure d'été (UTC+2).
+on:
+  schedule:
+    - cron: "0 7,8,9,10,11,14,15,17,19,20 * * *"
+    - cron: "30 5,6,11,12,15,16,17,18 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publier ce qui est dû
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 publier_du.py
+      - name: Enregistrer le planning
+        run: |
+          git config user.name "royal-milo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet planning.json; then
+            git add planning.json
+            git commit -m "Publication : mise à jour du planning"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
