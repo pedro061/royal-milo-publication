@@ -21,7 +21,51 @@
   "video": "reel.mp4",
   "couverture": "couverture.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "TEST OK",
+  "resultat": {
+   "fichier": "reel.mp4 9159513 octets",
+   "instagram": {
+    "id": "17841423876359966",
+    "followers_count": 1517,
+    "username": "royalmiloshop"
+   },
+   "page": {
+    "name": "Royal Milo",
+    "instagram_business_account": {
+     "username": "royalmiloshop",
+     "id": "17841423876359966"
+    },
+    "id": "1521116437741178"
+   },
+   "couverture_url": "ok",
+   "reel_instagram_conteneur": "18132970456795879",
+   "story_instagram_conteneur": "18132970657795879",
+   "reel_facebook_brouillon": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122108085495539029",
+    "video_id": "1447342576882209"
+   },
+   "reel_facebook_brouillon_supprime": true,
+   "story_facebook_upload": {
+    "video_status": "upload_complete",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 9159513
+    },
+    "processing_phase": {
+     "status": "not_started"
+    },
+    "publishing_phase": {
+     "status": "not_started"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "NOTE": "Conteneurs Instagram créés mais NON publiés (ils expirent en 24 h). Story Facebook importée mais NON publiée."
+  },
+  "publie_le": "2026-11-14T08:32:41+00:00",
+  "videos_supprimees": true
  }
 ]
