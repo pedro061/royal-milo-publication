@@ -7,7 +7,10 @@
   "video": "reel.mp4",
   "couverture": "couverture.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "ERREUR": "ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "publie_le": "2026-11-14T08:30:25+00:00"
  }
 ]
