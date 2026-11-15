@@ -107,7 +107,7 @@
   "video": "reel.mp4",
   "couverture": "couverture.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ANNULÉ",
   "resultat": {}
  },
  {
@@ -118,7 +118,7 @@
   "video": "reel.mp4",
   "couverture": "couverture.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ANNULÉ",
   "resultat": {}
  },
  {
@@ -129,7 +129,7 @@
   "video": "reel.mp4",
   "couverture": "couverture.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ANNULÉ",
   "resultat": {}
  },
  {
@@ -140,7 +140,7 @@
   "video": "reel.mp4",
   "couverture": "couverture.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ANNULÉ",
   "resultat": {}
  },
  {
@@ -151,7 +151,7 @@
   "video": "reel.mp4",
   "couverture": "couverture.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ANNULÉ",
   "resultat": {}
  }
 ]
