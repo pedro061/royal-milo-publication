@@ -325,7 +325,7 @@
   "video": "Milo_Adventures_09_Zermatt.mp4",
   "couverture": "cover_09_Zermatt.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -336,7 +336,7 @@
   "video": "Milo_Adventures_10_Rome.mp4",
   "couverture": "cover_10_Rome.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -347,7 +347,7 @@
   "video": "Milo_Adventures_11_London.mp4",
   "couverture": "cover_11_London.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -358,7 +358,7 @@
   "video": "Milo_Adventures_12_Santorini.mp4",
   "couverture": "cover_12_Santorini.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -369,7 +369,7 @@
   "video": "Milo_Adventures_13_Lapland.mp4",
   "couverture": "cover_13_Lapland.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -380,7 +380,7 @@
   "video": "Milo_Adventures_14_Amsterdam.mp4",
   "couverture": "cover_14_Amsterdam.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -391,7 +391,7 @@
   "video": "Milo_Adventures_15_Giza.mp4",
   "couverture": "cover_15_Giza.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  }
 ]
