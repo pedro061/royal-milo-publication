@@ -129,8 +129,52 @@
   "video": "Milo_Adventures_01_Tokyo.mp4",
   "couverture": "cover_01_Tokyo.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "TEST OK",
+  "resultat": {
+   "fichier": "Milo_Adventures_01_Tokyo.mp4 8910407 octets",
+   "instagram": {
+    "id": "17841423876359966",
+    "followers_count": 1518,
+    "username": "theroyalmilo.golden"
+   },
+   "page": {
+    "name": "Royal Milo",
+    "instagram_business_account": {
+     "username": "theroyalmilo.golden",
+     "id": "17841423876359966"
+    },
+    "id": "1521116437741178"
+   },
+   "couverture_url": "ok",
+   "reel_instagram_conteneur": "18133349488795879",
+   "story_instagram_conteneur": "18133349668795879",
+   "reel_facebook_brouillon": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122109196707539029",
+    "video_id": "1084388994651025"
+   },
+   "reel_facebook_brouillon_supprime": true,
+   "story_facebook_upload": {
+    "video_status": "upload_complete",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 8910407
+    },
+    "processing_phase": {
+     "status": "not_started"
+    },
+    "publishing_phase": {
+     "status": "not_started"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "NOTE": "Conteneurs Instagram créés mais NON publiés (ils expirent en 24 h). Story Facebook importée mais NON publiée."
+  },
+  "publie_le": "2026-11-15T17:01:02+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261115-1830",
