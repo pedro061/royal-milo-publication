@@ -248,8 +248,28 @@
   "video": "Milo_Adventures_16_Nara.mp4",
   "couverture": "cover_16_Nara.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18078707957773876"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122109854037539029",
+    "video_id": "1130018136506147"
+   },
+   "story_instagram": {
+    "id": "18027213212954580"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2143889609551520"
+   }
+  },
+  "publie_le": "2026-11-16T20:19:25+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261117-1900",
