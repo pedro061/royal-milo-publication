@@ -279,8 +279,28 @@
   "video": "Milo_Adventures_17_Arashiyama.mp4",
   "couverture": "cover_17_Arashiyama.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17916559812515307"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122110297521539029",
+    "video_id": "1733336878143471"
+   },
+   "story_instagram": {
+    "id": "17888589507501966"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1012990611820982"
+   }
+  },
+  "publie_le": "2026-11-17T17:03:20+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261118-1900",
