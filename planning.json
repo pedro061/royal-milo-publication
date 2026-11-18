@@ -310,8 +310,28 @@
   "video": "Milo_Adventures_18_Osaka.mp4",
   "couverture": "cover_18_Osaka.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18083979818372142"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122110856685539029",
+    "video_id": "1151407943948679"
+   },
+   "story_instagram": {
+    "id": "18049432910831958"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1127389286723792"
+   }
+  },
+  "publie_le": "2026-11-18T17:03:10+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261119-1900",
