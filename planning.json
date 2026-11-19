@@ -341,8 +341,27 @@
   "video": "Milo_Adventures_19_Kinkakuji.mp4",
   "couverture": "cover_19_Kinkakuji.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18116854130173301"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122111372919539029",
+    "video_id": "29517675661258107"
+   },
+   "story_instagram": {
+    "ERREUR": "[ig-api-upload, 12132699 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1737710564574205"
+   }
+  },
+  "publie_le": "2026-11-19T17:04:14+00:00"
  },
  {
   "tag": "reel-20261120-1900",
