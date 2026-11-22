@@ -432,8 +432,28 @@
   "video": "Milo_Adventures_22_Snow_Monkeys.mp4",
   "couverture": "cover_22_Snow_Monkeys.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18110196329198220"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122112636291539029",
+    "video_id": "1430061385776245"
+   },
+   "story_instagram": {
+    "id": "18116763596146858"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1678773997292809"
+   }
+  },
+  "publie_le": "2026-11-22T17:02:46+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261123-1900",
