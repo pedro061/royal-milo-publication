@@ -474,7 +474,7 @@
   "video": "Milo_Adventures_Paris_01_Croissant.mp4",
   "couverture": "cover_Paris_01_Croissant.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "STAND-BY",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Error validating application. Application has been deleted.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AjmpEaLbbastJieuaoVwsTM\"}}"
@@ -510,7 +510,7 @@
   "video": "Milo_Adventures_Paris_02_Louvre.mp4",
   "couverture": "cover_Paris_02_Louvre.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -532,7 +532,7 @@
   "video": "Milo_Adventures_Paris_03_Baguette.mp4",
   "couverture": "cover_Paris_03_Baguette.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -554,7 +554,7 @@
   "video": "Milo_Adventures_Paris_04_Montmartre.mp4",
   "couverture": "cover_Paris_04_Montmartre.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -576,7 +576,7 @@
   "video": "Milo_Adventures_Paris_05_Luxembourg.mp4",
   "couverture": "cover_Paris_05_Luxembourg.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -598,7 +598,7 @@
   "video": "Milo_Adventures_Paris_06_Pont_Alexandre.mp4",
   "couverture": "cover_Paris_06_Pont_Alexandre.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  },
  {
@@ -620,7 +620,7 @@
   "video": "Milo_Adventures_Paris_07_Champs_Elysees.mp4",
   "couverture": "cover_Paris_07_Champs_Elysees.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "STAND-BY",
   "resultat": {}
  }
 ]
