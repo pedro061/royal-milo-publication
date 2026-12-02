@@ -662,8 +662,28 @@
   "video": "Milo_Adventures_Morocco_03_Argan_Goats.mp4",
   "couverture": "cover_Morocco_03_A.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18162640669513504"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122116666119539029",
+    "video_id": "1175198072033967"
+   },
+   "story_instagram": {
+    "id": "17996985846099406"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1468423872023584"
+   }
+  },
+  "publie_le": "2026-12-02T16:36:59+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261203-1800",
