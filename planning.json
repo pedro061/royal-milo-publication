@@ -693,8 +693,28 @@
   "video": "Milo_Adventures_Morocco_04_Spice_Souk.mp4",
   "couverture": "cover_Morocco_04_B.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18113112398214965"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122116953261539029",
+    "video_id": "1163780763023694"
+   },
+   "story_instagram": {
+    "id": "17946471066162215"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1775190930255391"
+   }
+  },
+  "publie_le": "2026-12-03T16:47:32+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261204-1800",
