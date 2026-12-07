@@ -848,8 +848,28 @@
   "video": "Milo_Adventures_Thailand_01_Elephant.mp4",
   "couverture": "cover_Thailand_01_A.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18119475488126926"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122118111183539029",
+    "video_id": "3909363925868426"
+   },
+   "story_instagram": {
+    "id": "18152990698566189"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1145046704805724"
+   }
+  },
+  "publie_le": "2026-12-07T16:47:09+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261208-1808",
