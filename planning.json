@@ -879,8 +879,28 @@
   "video": "Milo_Adventures_Thailand_02_FloatingMarket.mp4",
   "couverture": "cover_Thailand_02.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18647144458012789"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122118440127539029",
+    "video_id": "2619006218525809"
+   },
+   "story_instagram": {
+    "id": "17955188472347840"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2276260959970674"
+   }
+  },
+  "publie_le": "2026-12-08T17:12:01+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261209-1739",
