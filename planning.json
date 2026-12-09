@@ -910,8 +910,28 @@
   "video": "Milo_Adventures_Thailand_03_TukTuk.mp4",
   "couverture": "cover_Thailand_03.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18022828997957964"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122118813975539029",
+    "video_id": "1757762185927437"
+   },
+   "story_instagram": {
+    "id": "18511091773097771"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2179437972934816"
+   }
+  },
+  "publie_le": "2026-12-09T16:42:16+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261210-1747",
