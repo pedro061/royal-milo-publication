@@ -1245,8 +1245,22 @@
   "video": "Royal_Milo_r011.mp4",
   "couverture": "cover.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Error validating application. Application has been deleted.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Aldc_MQG5Emi1ZOTf6GMHr-\"}}"
+   },
+   "reel_facebook": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Error validating application. Application has been deleted.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A8R7p6hWBlgPEiOODInjHsm\"}}"
+   },
+   "story_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Error validating application. Application has been deleted.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8yQ80Y2JyO5i34Q06v0nDQ\"}}"
+   },
+   "story_facebook": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Error validating application. Application has been deleted.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AF7sfP6pFB3wm4dKc68zg8b\"}}"
+   }
+  },
+  "publie_le": "2026-12-14T17:01:07+00:00"
  },
  {
   "tag": "reel-20261214-2053",
