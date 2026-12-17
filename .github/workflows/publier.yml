@@ -21,7 +21,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # ref: main : un passage mis en file pendant le précédent prend le planning À JOUR,
+      # pas le commit figé au déclenchement (sinon il republie ce qui vient de sortir :
+      # doublons Facebook du 15 au 17/12/2026).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Publier ce qui est dû
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
