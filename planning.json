@@ -1494,10 +1494,11 @@
   "video": "Royal_Milo_r014.mp4",
   "couverture": "cover.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 14487235 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"The ig container is not in the status to upload a video\\\"}}\"}}"
+    "id": "18133911593307587",
+    "note": "republié à la main depuis le PC le 17/12 ~19:45 (meta_api.py reel), erreur passagère Meta à 18:03"
    },
    "reel_facebook": {
     "success": true,
