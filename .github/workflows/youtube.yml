@@ -1,9 +1,13 @@
 name: Envoyer sur YouTube
 
 # Envoie à l'avance les reels des Releases sur YouTube, avec leur heure de sortie (youtube_du.py).
-# Un passage par heure ; il s'arrête tout de suite s'il n'y a rien à faire ou pendant la pause après une limite YouTube.
+# Un passage après chaque passage de publication (lancé par cron-job.org, fiable) : le 29/12/2026, GitHub n'a jamais lancé
+# l'horaire ci-dessous. Il reste en secours. Le script s'arrête tout de suite s'il n'y a rien à faire ou pendant la pause de 3 h.
 # Jamais de déclencheur « pull_request » ici : ce dépôt est public et ce travail utilise un secret.
 on:
+  workflow_run:
+    workflows: ["Publier les reels Royal Milo"]
+    types: [completed]
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
