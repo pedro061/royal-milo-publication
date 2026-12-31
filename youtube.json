@@ -3,7 +3,7 @@
  "chaine": "UC2AHLysK46oGU1TwlSziIlg",
  "langue": "en",
  "categorie": "15",
- "pause_jusqu_a": "2026-12-31T09:55:28+00:00",
+ "pause_jusqu_a": "2026-12-31T16:01:48+00:00",
  "videos": [
   {
    "tag": "reel-20270110-2100",
@@ -153,13 +153,17 @@
    "tag": "reel-20270119-1447",
    "heure": "2027-01-19T14:43:00+01:00",
    "titre": "These footprints are NOT ours 🐾😨 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "8uIlUXkaK-4",
+   "envoye_le": "2026-12-31T13:01:42+00:00"
   },
   {
    "tag": "reel-20270119-1753",
    "heure": "2027-01-19T18:08:00+01:00",
    "titre": "Every night, something ANSWERS his light 🗼😱 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "E8P03BT2r38",
+   "envoye_le": "2026-12-31T13:01:46+00:00"
   },
   {
    "tag": "reel-20270119-2057",
