@@ -2977,8 +2977,30 @@
   "video": "Royal_Milo_r059.mp4",
   "couverture": "cover.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18078429386786783"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122125049367539029",
+    "video_id": "1763535075199108"
+   },
+   "story_instagram": {
+    "id": "18207883969390666"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1901458140877583"
+   }
+  },
+  "premier_essai": "2027-01-01T17:12:48+00:00",
+  "essais": 1,
+  "publie_le": "2027-01-01T17:12:48+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20270101-2104",
