@@ -174,7 +174,7 @@ def _ig_wait(container, tries=120):
     raise SystemExit("Délai dépassé pendant le traitement Instagram")
 
 
-def ig_container(media_type, path, caption=None, cover=None, essais=3):
+def ig_container(media_type, path, caption=None, cover=None, essais=3, essai_abonnes=False):
     """Un conteneur Instagram ne reçoit qu'un envoi : en cas d'échec, on en recrée un neuf.
     17/12/2026 : r014 refusé (« The ig container is not in the status to upload a video ») parce que
     l'ancien code renvoyait la vidéo 3 fois dans le même conteneur. Repris des 10 comptes (20 s d'attente)."""
@@ -185,6 +185,8 @@ def ig_container(media_type, path, caption=None, cover=None, essais=3):
         data["share_to_feed"] = "true"
         if cover:
             data["cover_url"] = cover_url(cover)
+        if essai_abonnes:   # 02/01/2027 : « reel d'essai », vu seulement par les non-abonnés, absent du profil
+            data["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
     erreurs = []
     for essai in range(essais):
         try:
@@ -206,6 +208,11 @@ def ig_publish(cid):
 
 def reel(path, caption, cover=None):
     return ig_publish(ig_container("REELS", path, caption, cover))
+
+
+def reel_essai(path, caption, cover=None):
+    """Reel d'essai Instagram (compte pro d'au moins 200 abonnés). MANUAL : ne passe jamais seul sur le profil."""
+    return ig_publish(ig_container("REELS", path, caption, cover, essai_abonnes=True))
 
 
 def story(path):
@@ -274,7 +281,7 @@ def deja_publie(nom, caption, depuis):
     17/12/2026 : sert aux reprises automatiques de publier_du.py."""
     debut = (caption or "").strip()[:60]
     try:
-        if nom == "reel_instagram":
+        if nom in ("reel_instagram", "reel_instagram_essai"):
             for m in call("GET", f"{BASE}/{IG}/media", {"fields": "id,caption,timestamp", "limit": "15"}).get("data", []):
                 t = _date(m.get("timestamp"))
                 if t and t >= depuis and (m.get("caption") or "").strip()[:60] == debut:
@@ -307,11 +314,14 @@ def tout(path, legende_file, cover=None, seulement=None):
     caption = open(legende_file, encoding="utf-8-sig").read()
     res = {}
     for nom, fn in (("reel_instagram", lambda: reel(path, caption, cover)),
+                    ("reel_instagram_essai", lambda: reel_essai(path, caption, cover)),
                     ("reel_facebook", lambda: fb_reel(path, caption, cover)),
                     ("story_instagram", lambda: story(path)),
                     ("story_facebook", lambda: fb_story(path))):
         if seulement and nom not in seulement:
             continue
+        if nom == "reel_instagram_essai" and not seulement:
+            continue   # jamais dans « les 4 » : seulement si on le demande par son nom
         try:
             res[nom] = fn()
             log(f"OK {nom}: {json.dumps(res[nom])}")
